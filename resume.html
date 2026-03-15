@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="zh-TW">
 <head>
@@ -5,6 +6,7 @@
 <title>楊程竣 - 個人履歷</title>
 
 <style>
+
 body{
     font-family: Arial, sans-serif;
     margin:0;
@@ -25,6 +27,16 @@ header h1{
 
 header p{
     margin:5px;
+}
+
+/* 大頭照 */
+.profile-img{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-top:20px;
+    border:5px solid white;
 }
 
 section{
@@ -68,6 +80,7 @@ footer{
     margin:30px;
     color:#777;
 }
+
 </style>
 
 </head>
@@ -75,63 +88,87 @@ footer{
 <body>
 
 <header>
+
 <h1>楊程竣</h1>
 <p>亞洲大學學生</p>
 <p>學號：114024053</p>
+
+<!-- 照片 -->
+<img src="images/photo.jpg" class="profile-img">
+
 </header>
 
 <section>
 <h2>自我介紹 About Me</h2>
+
 <p>
 您好，我是楊程竣，目前就讀於亞洲大學資訊傳播學系。
 對於數位媒體、影像製作與創意設計有高度興趣，
 平時也會接觸影片剪輯、攝影與基礎網站設計，
 希望未來能在媒體與數位內容領域持續發展。
 </p>
+
 </section>
 
 <section>
+
 <h2>學歷 Education</h2>
+
 <ul>
 <li>亞洲大學 資訊傳播學系</li>
 </ul>
+
 </section>
 
 <section>
+
 <h2>技能 Skills</h2>
+
 <div class="skill">Photography 攝影</div>
 <div class="skill">Video Editing 影片剪輯</div>
 <div class="skill">Illustrator</div>
 <div class="skill">HTML</div>
 <div class="skill">Creative Thinking</div>
+
 </section>
 
 <section>
+
 <h2>作品與專題 Projects</h2>
+
 <ul>
 <li>咖啡渣手工肥皂環保再利用專題</li>
 <li>霧峰農會酒莊訪談影片</li>
 <li>個人網站設計練習</li>
 </ul>
+
 </section>
 
 <section>
+
 <h2>聯絡方式 Contact</h2>
-<p>Email：example@email.com</p>
-<p>Instagram：your_instagram</p>
+
+<p>Email：blanket9606160501@gmail.com</p>
+<p>Instagram：yang._0616</p>
 
 <button onclick="showMessage()">點我</button>
+
 <p id="msg"></p>
+
 </section>
 
 <footer>
+
 © 2026 楊程竣 Personal Resume
+
 </footer>
 
 <script>
+
 function showMessage(){
     document.getElementById("msg").innerHTML="感謝您瀏覽我的履歷網站！";
 }
+
 </script>
 
 </body>
